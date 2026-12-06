@@ -1,0 +1,5 @@
+Variabel,B,SE,t,p
+Konstanta,0.72,0.86,0.85,0.404
+Kelengkapan Fitur (X1),0.73,0.18,4.01,< 0.001***
+Kemudahan Fitur (X2),-0.02,0.17,-0.15,0.884
+Hambatan Fitur Pro (X3),0.09,0.14,0.64,0.526
